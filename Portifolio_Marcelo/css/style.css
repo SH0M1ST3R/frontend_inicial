@@ -1,3 +1,31 @@
 body{
-    background-color: #635f5f ;
+    background-color: #5F6A4C ;
+    color: whitesmoke;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 16px;
+    margin: 0px;
+}
+
+nav{
+    /* background-color: #929789 ; */
+    margin: 0px;
+    padding: 10px;
+    list-style-type: none;
+    display: flex; gap: 20px ;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    font-width: bold;
+    /* justify-content: space-between; */
+    
+    
+}
+
+a{
+    color: rgba(0, 0, 255, 0.699);
+    text-decoration: none;
+}
+
+a:hover{
+    color: blueviolet;
 }
