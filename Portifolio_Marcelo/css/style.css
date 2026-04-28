@@ -4,6 +4,9 @@ body{
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     padding: 16px;
     margin: 0px;
+    background-image: url(../img/CS.png);
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 
 nav{
