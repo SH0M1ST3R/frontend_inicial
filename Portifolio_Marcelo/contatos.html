@@ -4,18 +4,60 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Marcelo">
-    <title>Portifólio Marcelo</title>
+    <title>Contatos</title>
+    <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-    <nav>
+     <nav>
+        <a href="home.html"><li>HOME</li></a>
+        <a href="projetos.html"><li>PROJETOS</li></a>
+        <a href="contatos.html"><li>CONTATOS</li></a>
+    </nav>
+    <main>
+        <h1>Contate-nos</h1>
+        <form action="#" method="post">
+            <div class="form-grupo">
+                <label for="nome">Nome:</label>
+                <input type="text" name="#" id="nome" placeholder="Ex: Diane Fernandes" required>
+            </div>
+            <div class="form-grupo">
+                <label for="email">Email:</label>
+                <input type="email" name="#" id="email" placeholder="Ex: Sh0m1st3r@gmail.com" required>
+            </div>
+            <div class="form-grupo">
+                <label for="telefone">Telefone:</label>
+                <input type="text" name="#" id="telefone" placeholder="Ex: (99) 99999-9999">
+            </div>
+            <div class="form-grupo">
+                <label for="sms">Mensagem</label>
+                <textarea name="#" id="sms" placeholder="Digite sua mensagem aqui" rows="15" cols="30" required></textarea>
+            </div>
+            <h4>Como soube de nós?</h4>
+            <div class="rad">
+                <input type="radio" name="#" id="face" value="Facebook">
+                <label for="face">Facebook</label>
+                <input type="radio" name="#" id="wpp" value="Whatsapp">
+                <label for="wpp">Whatsapp</label>
+                <input type="radio" name="#" id="git" value="Github">
+                <label for="git">Github</label>
+                <input type="radio" name="#" id="link" value="Linkedin">
+                <label for="link">Linkedin</label>
+                <input type="radio" name="#" id="frd" value="Amigos">
+                <label for="frd">Amigos</label>
+            </div>
+            <div class="botao">
+                <button type="submit">Enviar</button>
+                <button type="reset">Limpar</button>
+            </div>
+        </form>
+    </main>
       <footer>
-        <h4>Contatos IMG(LINK)</h4>
+        <h4>Contatos</h4>
         <div class="logo">
-            <a href="https://github.com/SH0M1ST3R" target="_blank"><img src="./img/Github_icon.svg" alt="" height="20px" width="20px"></a>
-            <a href="https://www.linkedin.com/login" target="_blank"><img src="./img/icon_linkedin.svg" alt="" height="20px" width="20px"></a>
-            <a href="https://wa.me/5592992073011?text=Ol%C3%A1%2C%20poder%C3%ADamos%20conversar%20sobre%20um%20projeto%20%3F" target="_blank"><img src="./img/whatsapp_icon.svg" alt="" height="20px" width="20px"></a>
+            <a class="rdp" href="https://github.com/SH0M1ST3R" target="_blank"><img src="./img/Github_icon.svg" alt="" height="20px" width="20px"></a>
+            <a class="rdp" href="https://www.linkedin.com/login" target="_blank"><img src="./img/icon_linkedin.svg" alt="" height="20px" width="20px"></a>
+            <a class="rdp" href="https://wa.me/5592992073011?text=Ol%C3%A1%2C%20poder%C3%ADamos%20conversar%20sobre%20um%20projeto%20%3F" target="_blank"><img src="./img/whatsapp_icon.svg" alt="" height="20px" width="20px"></a>
         </div>
-        </nav>
         <div>
             <div id="copy">&copy; Desenvolvido pela turma MBI - Fucapi 2026
         </div>

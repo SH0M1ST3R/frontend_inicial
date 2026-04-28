@@ -14,18 +14,103 @@ nav{
     display: flex; gap: 20px ;
     justify-content: center;
     align-items: center;
-    font-size: 15px;
-    font-width: bold;
-    /* justify-content: space-between; */
-    
     
 }
 
 a{
-    color: rgba(0, 0, 255, 0.699);
+    margin: 0px;
+    padding: 10px;
+    list-style-type: none;
+    display: flex; gap: 20px ;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    color: white; 
     text-decoration: none;
+    
+}
+
+.rdp{
+    justify-content: left;
+    align-items: left;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: (1 , 1fr) ;
 }
 
 a:hover{
-    color: blueviolet;
+    color: #d4e27a9d;
+}
+
+#copy{
+    margin-top: 20px; 
+}
+
+/*Contatos*/
+h1{
+    text-align: center
+}
+
+.form-grupo{
+    text-align: center;
+}
+.form-grupo label{
+    display: block;
+    margin-bottom: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    
+}
+.form-grupo input,
+.form-grupo textarea{
+    width: 80%;
+    padding: 10px;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.rad{
+display: grid;
+grid-template-columns: 20px 1fr;
+gap: 10px;
+}
+
+button[type="submit"],
+button[type="reset"]{
+    width: 25%;
+    padding: 15px;
+    border: none;
+    border-radius: 4px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button[type="submit"]{
+    background-color:#5F6A4C ;
+    color:white;
+    border: 1px solid black;
+    box-shadow: 2px 2px 2px black ;
+}
+
+button[type="reset"]{
+    background-color:#5F6A4C ;
+    color:white;
+    border: 1px solid black;
+    box-shadow: 2px 2px 2px black;
+}
+
+.botao{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+button[type="submit"]:hover{
+    color: #d4e27a9d;
+}
+
+button[type="reset"]:hover{
+    color: #d4e27a9d;
 }
