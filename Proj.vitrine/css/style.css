@@ -1,0 +1,30 @@
+/* Remoção de bordas da página */
+*{
+    margin: 0;
+    margin-left: 0px;
+}
+/* Barra de navegação */
+.nav{
+    background-color: rgb(117, 194, 162);
+    padding: 15px;
+    position: fixed;
+    width: 100%;   
+    font-size: 17px;
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+   
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+li:hover{
+   font-size: 20px;
+}
